@@ -72,9 +72,12 @@ Spider is a Rust-based, AI-friendly web scraping and crawling cloud. Point it at
 
 Everything profiled for Spider is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/spider-cloud/](https://apis.io/providers/spider-cloud/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (14)
 
 - [Spider Cloud MCP Server](https://apis.io/apis/spider-cloud/spider-mcp/) — Spider's hosted Model Context Protocol server exposes 22 tools — eight core operations (crawl, scrape, search, links, screenshot, unblocker, transform,…
+- [Spider Account API](https://apis.io/apis/spider-cloud/spider-cloud-account-api/) — Your balance.
+- [Spider AI API](https://apis.io/apis/spider-cloud/spider-cloud-ai-api/) — Routes driven by a natural-language prompt. Needs an AI plan.
+- [Spider Core API](https://apis.io/apis/spider-cloud/spider-cloud-core-api/) — Fetch, crawl, search and convert. Billed in credits.
 - [Spider Crawling API](https://apis.io/apis/spider-cloud/spider-cloud-crawling-api/) — Recursively crawl entire websites and collect every page.
 - [Spider Data API](https://apis.io/apis/spider-cloud/spider-cloud-data-api/) — Account data — scraper directory, crawl logs, credits balance.
 - [Spider Fetch API](https://apis.io/apis/spider-cloud/spider-cloud-fetch-api/) — Per-website APIs with AI-discovered configurations.
@@ -84,10 +87,17 @@ Everything profiled for Spider is published on APIs.io rather than in this repos
 - [Spider Search API](https://apis.io/apis/spider-cloud/spider-cloud-search-api/) — Search the web and crawl results.
 - [Spider Transform API](https://apis.io/apis/spider-cloud/spider-cloud-transform-api/) — Convert raw HTML or PDF into clean output (markdown, JSON, text).
 - [Spider Unblocker API](https://apis.io/apis/spider-cloud/spider-cloud-unblocker-api/) — Access content behind anti-bot protections.
+- [Spider Unlimited API](https://apis.io/apis/spider-cloud/spider-cloud-unlimited-api/) — The same routes at a flat monthly rate by concurrency. Needs an Unlimited plan.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Spider Cloud Webhooks](https://apis.io/asyncapis/spider-cloud/spider-cloud-webhooks/)
 
 #### MCP servers (1)
 
@@ -99,7 +109,24 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Spider Cloud Agentic Access](https://apis.io/agentic-access/spider-cloud/spider-cloud-agentic-access/)
+- [Spider Agentic Access](https://apis.io/agentic-access/spider-cloud/spider-cloud-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AIRequestExtras](https://apis.io/schemas/spider-cloud/spider-cloud-airequest-extras/)
+- [CreditsResponse](https://apis.io/schemas/spider-cloud/spider-cloud-credits-response/)
+- [RequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-request-params/)
+- [ScreenshotRequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-screenshot-request-params/)
+- [SearchRequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-search-request-params/)
+- [TransformRequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-transform-request-params/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Spider Cloud Context](https://apis.io/jsonld/spider-cloud/spider-cloud-context/)
 
 #### Collections (10)
 
@@ -116,30 +143,36 @@ Postman and Open Collection request collections.
 - [Spider Cloud Crawling Transform API](https://apis.io/collections/spider-cloud/open-spider-cloud-transform-api/)
 - [Spider Cloud Crawling Unblocker API](https://apis.io/collections/spider-cloud/open-spider-cloud-unblocker-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Spider API Rules](https://apis.io/rules/spider-cloud/spider-cloud-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Spider Cloud Authentication](https://apis.io/security/spider-cloud/spider-cloud-authentication/)
-- [Spider Cloud Domain Security](https://apis.io/security/spider-cloud/spider-cloud-domain-security/)
+- [Spider Authentication](https://apis.io/security/spider-cloud/spider-cloud-authentication/)
+- [Spider Domain Security](https://apis.io/security/spider-cloud/spider-cloud-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Spider Cloud Plans Pricing](https://apis.io/plans/spider-cloud/spider-cloud-plans-pricing/)
+- [Spider Plans Pricing](https://apis.io/plans/spider-cloud/spider-cloud-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Spider Cloud Rate Limits](https://apis.io/rate-limits/spider-cloud/spider-cloud-rate-limits/)
+- [Spider Rate Limits](https://apis.io/rate-limits/spider-cloud/spider-cloud-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Spider Cloud Finops](https://apis.io/finops/spider-cloud/spider-cloud-finops/)
+- [Spider Finops](https://apis.io/finops/spider-cloud/spider-cloud-finops/)
 
 ## Where to find this API
 
@@ -150,23 +183,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://spider.cloud/docs/api)
 - [Pricing](https://spider.cloud/pricing)
 - [Blog](https://spider.cloud/blog)
+- [Terms of service](https://spider.cloud/Terms)
 - [GitHub](https://github.com/spider-rs)
 - [Status](https://spidercloud.statuspage.io)
 
 ## API Evangelist rating
 
-**Kin Score 31.9** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 33.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 50.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Discoverability | 75.0 |
+| Contract quality | 54.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 18.4 |
+| Access clarity | 17.0 |
 
-**Agent readiness 44.2** — agent-ready (gated down from agent-native)
+**Agent readiness 49.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -191,8 +225,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/spider-cloud/](https://apis.io/providers/spider-cloud/).
 
