@@ -75,18 +75,18 @@ Everything profiled for Spider is published on APIs.io rather than in this repos
 ### APIs (14)
 
 - [Spider Cloud MCP Server](https://apis.io/apis/spider-cloud/spider-mcp/) — Spider's hosted Model Context Protocol server exposes 22 tools — eight core operations (crawl, scrape, search, links, screenshot, unblocker, transform,…
-- [Spider Account API](https://apis.io/apis/spider-cloud/spider-cloud-account-api/) — Your balance.
-- [Spider AI API](https://apis.io/apis/spider-cloud/spider-cloud-ai-api/) — Routes driven by a natural-language prompt. Needs an AI plan.
-- [Spider Core API](https://apis.io/apis/spider-cloud/spider-cloud-core-api/) — Fetch, crawl, search and convert. Billed in credits.
-- [Spider Crawling API](https://apis.io/apis/spider-cloud/spider-cloud-crawling-api/) — Recursively crawl entire websites and collect every page.
-- [Spider Data API](https://apis.io/apis/spider-cloud/spider-cloud-data-api/) — Account data — scraper directory, crawl logs, credits balance.
-- [Spider Fetch API](https://apis.io/apis/spider-cloud/spider-cloud-fetch-api/) — Per-website APIs with AI-discovered configurations.
 - [Spider Links API](https://apis.io/apis/spider-cloud/spider-cloud-links-api/) — Collect all links from a website.
 - [Spider Scraping API](https://apis.io/apis/spider-cloud/spider-cloud-scraping-api/) — Extract content from individual web pages.
 - [Spider Screenshot API](https://apis.io/apis/spider-cloud/spider-cloud-screenshot-api/) — Capture full-page or viewport screenshots.
 - [Spider Search API](https://apis.io/apis/spider-cloud/spider-cloud-search-api/) — Search the web and crawl results.
 - [Spider Transform API](https://apis.io/apis/spider-cloud/spider-cloud-transform-api/) — Convert raw HTML or PDF into clean output (markdown, JSON, text).
 - [Spider Unblocker API](https://apis.io/apis/spider-cloud/spider-cloud-unblocker-api/) — Access content behind anti-bot protections.
+- [Spider Account API](https://apis.io/apis/spider-cloud/spider-cloud-account-api/) — Your balance.
+- [Spider AI API](https://apis.io/apis/spider-cloud/spider-cloud-ai-api/) — Routes driven by a natural-language prompt. Needs an AI plan.
+- [Spider Core API](https://apis.io/apis/spider-cloud/spider-cloud-core-api/) — Fetch, crawl, search and convert. Billed in credits.
+- [Spider Crawling API](https://apis.io/apis/spider-cloud/spider-cloud-crawling-api/) — Recursively crawl entire websites and collect every page.
+- [Spider Data API](https://apis.io/apis/spider-cloud/spider-cloud-data-api/) — Account data — scraper directory, crawl logs, credits balance.
+- [Spider Fetch API](https://apis.io/apis/spider-cloud/spider-cloud-fetch-api/) — Per-website APIs with AI-discovered configurations.
 - [Spider Unlimited API](https://apis.io/apis/spider-cloud/spider-cloud-unlimited-api/) — The same routes at a flat monthly rate by concurrency. Needs an Unlimited plan.
 
 ### Published properties
@@ -111,16 +111,28 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Spider Agentic Access](https://apis.io/agentic-access/spider-cloud/spider-cloud-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (18)
 
 The data models the API reads and writes.
 
 - [AIRequestExtras](https://apis.io/schemas/spider-cloud/spider-cloud-airequest-extras/)
 - [CreditsResponse](https://apis.io/schemas/spider-cloud/spider-cloud-credits-response/)
+- [LinksRequest](https://apis.io/schemas/spider-cloud/spider-cloud-links-request/)
+- [LinksResponse](https://apis.io/schemas/spider-cloud/spider-cloud-links-response/)
 - [RequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-request-params/)
+- [ScrapeRequest](https://apis.io/schemas/spider-cloud/spider-cloud-scrape-request/)
+- [ScrapeResponse](https://apis.io/schemas/spider-cloud/spider-cloud-scrape-response/)
+- [ScreenshotRequest](https://apis.io/schemas/spider-cloud/spider-cloud-screenshot-request/)
 - [ScreenshotRequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-screenshot-request-params/)
+- [ScreenshotResponse](https://apis.io/schemas/spider-cloud/spider-cloud-screenshot-response/)
+- [SearchRequest](https://apis.io/schemas/spider-cloud/spider-cloud-search-request/)
 - [SearchRequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-search-request-params/)
+- [SearchResponse](https://apis.io/schemas/spider-cloud/spider-cloud-search-response/)
+- [TransformRequest](https://apis.io/schemas/spider-cloud/spider-cloud-transform-request/)
 - [TransformRequestParams](https://apis.io/schemas/spider-cloud/spider-cloud-transform-request-params/)
+- [TransformResponse](https://apis.io/schemas/spider-cloud/spider-cloud-transform-response/)
+- [UnblockerRequest](https://apis.io/schemas/spider-cloud/spider-cloud-unblocker-request/)
+- [UnblockerResponse](https://apis.io/schemas/spider-cloud/spider-cloud-unblocker-response/)
 
 #### JSON-LD (1)
 
